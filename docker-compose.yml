@@ -120,7 +120,7 @@ services:
   # Shared vLLM Chat API (OpenAI-compatible)
   # ──────────────────────────────────────────────
   vllm-chat:
-    image: vllm/vllm-openai:latest
+    image: vllm/vllm-openai:qwen4
     restart: unless-stopped
     ports:
       - "8000:8000"
@@ -136,15 +136,19 @@ services:
       - --api-key
       - ${VLLM_API_KEY}
       - --gpu-memory-utilization
-      - "0.90"
+      - "0.95"
       - --max-model-len
       - ${VLLM_MAX_MODEL_LEN}
       - --enable-auto-tool-choice
       - --tool-call-parser
-      - qwen3_coder
+      - qwen4
       - --reasoning-parser
-      - qwen3
+      - qwen4
       - --enable-prefix-caching
+      - --trust-remote-code
+      # Ampere cannot use the FP8 QSA indexer.
+      - --attention-config.indexer_kv_dtype
+      - bf16
     environment:
       HF_TOKEN: ${HF_TOKEN:-}
       NVIDIA_VISIBLE_DEVICES: ${VLLM_CHAT_VISIBLE_DEVICES}

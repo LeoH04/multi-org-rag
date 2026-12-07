@@ -28,7 +28,7 @@ spec:
   storageClassName: nfs-server
   resources:
     requests:
-      storage: 50Gi
+      storage: 500Gi
 
 ---
 # vLLM embedding model cache (HuggingFace download)

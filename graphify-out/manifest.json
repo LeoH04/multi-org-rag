@@ -1,0 +1,146 @@
+{
+  "Presentation/presentation.toc": {
+    "mtime": 1776781559.4642282,
+    "seen": 1794732862.812053,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "admin-monitor/package.json": {
+    "mtime": 1774708223.8930967,
+    "seen": 1794732862.812059,
+    "ast_hash": "7607be7cdc74dcdcf06792f8d938ddc2",
+    "semantic_hash": "7607be7cdc74dcdcf06792f8d938ddc2"
+  },
+  "admin-monitor/server.js": {
+    "mtime": 1782204190.5417876,
+    "seen": 1794732862.812062,
+    "ast_hash": "807aea43d197a046819aab7ba7245f29",
+    "semantic_hash": "807aea43d197a046819aab7ba7245f29"
+  },
+  "docker-compose.yml": {
+    "mtime": 1793551586.968357,
+    "seen": 1794732862.812063,
+    "ast_hash": "d9a6f8aa03200521353536ac6be66ae8",
+    "semantic_hash": "d9a6f8aa03200521353536ac6be66ae8"
+  },
+  "k8s/admin-monitor.yaml": {
+    "mtime": 1775660758.4943135,
+    "seen": 1794732862.812064,
+    "ast_hash": "db4c1e8940835ce486f2d7342195d009",
+    "semantic_hash": "db4c1e8940835ce486f2d7342195d009"
+  },
+  "k8s/backup-cronjob.yaml": {
+    "mtime": 1782204190.5435536,
+    "seen": 1794732862.8120651,
+    "ast_hash": "222a596d89112442232c773e41942edf",
+    "semantic_hash": "222a596d89112442232c773e41942edf"
+  },
+  "k8s/configmap-initdb.yaml": {
+    "mtime": 1782204190.5438302,
+    "seen": 1794732862.8120651,
+    "ast_hash": "365afb8d511232e57edecc2b8114fd8f",
+    "semantic_hash": "365afb8d511232e57edecc2b8114fd8f"
+  },
+  "k8s/configmap.yaml": {
+    "mtime": 1793551578.7323542,
+    "seen": 1794732862.812066,
+    "ast_hash": "20e0e1ca8422629412e674479dcf9ff8",
+    "semantic_hash": "20e0e1ca8422629412e674479dcf9ff8"
+  },
+  "k8s/ingress.yaml": {
+    "mtime": 1782204190.54466,
+    "seen": 1794732862.812067,
+    "ast_hash": "9d83e92d89b8e201ab9000daf42141d5",
+    "semantic_hash": "9d83e92d89b8e201ab9000daf42141d5"
+  },
+  "k8s/kustomization.yaml": {
+    "mtime": 1782204190.5451353,
+    "seen": 1794732862.812068,
+    "ast_hash": "79d4f176e7ffd862b8ad61c3e4014d4c",
+    "semantic_hash": "79d4f176e7ffd862b8ad61c3e4014d4c"
+  },
+  "k8s/n8n-ask.yaml": {
+    "mtime": 1782204190.5454445,
+    "seen": 1794732862.8120692,
+    "ast_hash": "2164351a218a91dde23ce74575745e1c",
+    "semantic_hash": "2164351a218a91dde23ce74575745e1c"
+  },
+  "k8s/n8n-gwf.yaml": {
+    "mtime": 1782204190.5456886,
+    "seen": 1794732862.81207,
+    "ast_hash": "cb7a92223e1093543fed7cc410794b58",
+    "semantic_hash": "cb7a92223e1093543fed7cc410794b58"
+  },
+  "k8s/n8n-inge-graessle.yaml": {
+    "mtime": 1782204190.5458612,
+    "seen": 1794732862.81207,
+    "ast_hash": "275bf092708ae5cad655f176358e8669",
+    "semantic_hash": "275bf092708ae5cad655f176358e8669"
+  },
+  "k8s/namespace.yaml": {
+    "mtime": 1774968676.620942,
+    "seen": 1794732862.8120708,
+    "ast_hash": "7a1e27424deb075bb35f52465bb4a7c9",
+    "semantic_hash": "7a1e27424deb075bb35f52465bb4a7c9"
+  },
+  "k8s/nginx-landing.yaml": {
+    "mtime": 1782204190.546184,
+    "seen": 1794732862.812072,
+    "ast_hash": "3d042ad522e18e8535a59148c1731020",
+    "semantic_hash": "3d042ad522e18e8535a59148c1731020"
+  },
+  "k8s/openwebui-ask.yaml": {
+    "mtime": 1782204190.5467427,
+    "seen": 1794732862.812073,
+    "ast_hash": "71a570667622aabd12d58dc6c7b25f2f",
+    "semantic_hash": "71a570667622aabd12d58dc6c7b25f2f"
+  },
+  "k8s/openwebui-gwf.yaml": {
+    "mtime": 1782204190.5471177,
+    "seen": 1794732862.812074,
+    "ast_hash": "a3daafa68fbcb98542867ff62b0743a4",
+    "semantic_hash": "a3daafa68fbcb98542867ff62b0743a4"
+  },
+  "k8s/openwebui-inge-graessle.yaml": {
+    "mtime": 1782204190.5474603,
+    "seen": 1794732862.812074,
+    "ast_hash": "fa3b3365cc1114d6e839cd72d2bffbf4",
+    "semantic_hash": "fa3b3365cc1114d6e839cd72d2bffbf4"
+  },
+  "k8s/postgres.yaml": {
+    "mtime": 1774968676.6217067,
+    "seen": 1794732862.812075,
+    "ast_hash": "242e1cc7ffe6050c693774a9e4cda0dc",
+    "semantic_hash": "242e1cc7ffe6050c693774a9e4cda0dc"
+  },
+  "k8s/pvc.yaml": {
+    "mtime": 1782204190.5477412,
+    "seen": 1794732862.812076,
+    "ast_hash": "148a8b6d3f9a188f5df9f4910f179d90",
+    "semantic_hash": "148a8b6d3f9a188f5df9f4910f179d90"
+  },
+  "k8s/tika.yaml": {
+    "mtime": 1774968676.6221774,
+    "seen": 1794732862.812077,
+    "ast_hash": "03e74e9d6d8f8d0a69739d0980ce7182",
+    "semantic_hash": "03e74e9d6d8f8d0a69739d0980ce7182"
+  },
+  "k8s/vllm-chat.yaml": {
+    "mtime": 1793551578.7573268,
+    "seen": 1794732862.812078,
+    "ast_hash": "e08a1bc04e34a895761d17eaed08bb7c",
+    "semantic_hash": "e08a1bc04e34a895761d17eaed08bb7c"
+  },
+  "k8s/vllm-embeddings.yaml": {
+    "mtime": 1782204190.5486674,
+    "seen": 1794732862.8120809,
+    "ast_hash": "a747869970de4bbb616f9043b53c58c3",
+    "semantic_hash": "a747869970de4bbb616f9043b53c58c3"
+  },
+  "k8s/vllm-reranker.yaml": {
+    "mtime": 1779169208.9339077,
+    "seen": 1794732862.8120818,
+    "ast_hash": "4c3e2ea0d2dc70ef1b4c2f77bc9d03f4",
+    "semantic_hash": "4c3e2ea0d2dc70ef1b4c2f77bc9d03f4"
+  }
+}
